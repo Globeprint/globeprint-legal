@@ -1,0 +1,4 @@
+Formas detalladas de países para Globeprint (una por país, código ISO numérico).
+Datos: © colaboradores de OpenStreetMap, disponibles bajo la Open Database License (ODbL 1.0),
+https://www.openstreetmap.org/copyright — derivados de geo-maps (countries-land-10m), simplificados
+y codificados (coordenadas ×10.000, diferencias sucesivas).
